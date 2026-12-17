@@ -1,0 +1,19 @@
+name = "A_Leaf_Condition_for_Bukh_Conlon_Conjecture"
+version = "0.1.0"
+keywords = ["math", "graph theory", "Turan", "formalization"]
+defaultTargets = ["LeafCondition"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+# The development was checked against the Mathlib revision recorded in README.md.
+# Replace this path dependency by a Git dependency for a self-contained build.
+path = "../mathlib"
+
+[[lean_lib]]
+name = "LeafCondition"
