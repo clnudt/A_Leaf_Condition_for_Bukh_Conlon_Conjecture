@@ -15,19 +15,19 @@ blow-up of $T$, obtained from $k$ disjoint copies of $T$ by identifying
 the copies of each root.
 
 A rooted tree $(T,R)$ is *balanced* if
-$$
+\begin{equation*}
 e(T)-e(T-X)\ge \rho |X|
 \qquad\text{for every non-empty }X\subseteq I.
-$$
+\end{equation*}
 Equivalently, $e(T[R\cup S])\le\rho|S|$ for every $S\subseteq I$
 (Lemma 2.2 of the paper).
 
 **Theorem 1.3.** Let $(T,R)$ be a balanced rooted tree whose root set is
 precisely the set of leaves of $T$. If $d_R(v)\ge2$ for every $v\in I$,
 then, for every fixed positive integer $k$,
-$$
+\begin{equation*}
 \operatorname{ex}(n,T_R^k)=O_{T,k}\!\left(n^{\,2-1/\rho}\right).
-$$
+\end{equation*}
 
 The implicit constants depend only on $T$ and $k$. This is the upper bound
 conjectured by Bukh and Conlon [BC18]. Together with their matching lower bound
